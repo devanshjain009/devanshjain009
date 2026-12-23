@@ -7,7 +7,7 @@
 
 I'm **Devansh Jain**, a B.Tech student in Computer Science and Engineering at **MNNIT Allahabad**. I build full-stack apps with **MERN** and generative AI tools with **LangChain** and **LangGraph**.
 
-I'm especially interested in how AI agents share context, use external tools through **MCP**, and pause for a person's input before continuing.
+I'm especially interested in how AI agents share context, use external tools through **MCP**.
 
 ## Selected projects
 

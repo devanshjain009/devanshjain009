@@ -1,41 +1,56 @@
-<img src="./assets/skyline.png" width="100%" alt="Devansh Jain · Computer Science and Engineering at MNNIT Allahabad · Full-stack development, AI agents and C++">
+<img src="./assets/aurora.svg" width="100%" alt="Devansh Jain · Computer Science at MNNIT Allahabad · Full-stack development and generative AI">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/devansh-jain-500ab823b/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/dev_ansh_jain_009/"><b>LeetCode</b></a> &nbsp; · &nbsp;
-  <a href="https://codeforces.com/profile/devanshjain09"><b>Codeforces</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/devanshjain009?tab=repositories"><b>All repositories</b></a>
+  <a href="https://github.com/devanshjain009?tab=repositories"><b>Repositories</b></a>
 </p>
 
-I'm **Devansh**, a computer science student at **MNNIT Allahabad**. I build web apps and AI agents. Lately I've been exploring two questions in my projects. How can a city spot duplicate reports of the same pothole? When should a travel agent pause and ask for a decision?
+I'm **Devansh Jain**, a B.Tech student in Computer Science and Engineering at **MNNIT Allahabad**. I build full-stack apps with **MERN** and generative AI tools with **LangChain** and **LangGraph**.
+
+I'm especially interested in how AI agents share context, use external tools through **MCP**, and pause for a person's input before continuing.
 
 ## Selected projects
 
-### [Urban Resolve](https://github.com/devanshjain009/Urban-Resolve)
+**[Multi-Agent Travel Concierge](https://github.com/devanshjain009/Multi-Agent-Travel-Concierge)** &nbsp; · &nbsp; `Python` `LangGraph` `LangChain` `Flask`  
+I built a planner that coordinates agents for flights, trains, hotels and weather. A custom MCP server connects them to travel APIs. Travelers can review a choice and pick up where they left off.
 
-Residents can report civic issues, upvote nearby reports and follow a complaint through resolution. I used location and keyword matching to flag duplicates, then added live status updates with Socket.IO.
+**[Urban Resolve](https://github.com/devanshjain009/Urban-Resolve)** &nbsp; · &nbsp; `MERN` `Socket.IO` `Leaflet` `Render`  
+Residents can report a problem on a map and follow it through resolution. I combined location and keyword matching so people can upvote a nearby report instead of filing a duplicate.
 
-`React` · `Node.js` · `Express` · `MongoDB` · `Socket.IO`
+<details>
+<summary><b>More projects</b></summary>
 
-### [Multi-Agent Travel Concierge](https://github.com/devanshjain009/Multi-Agent-Travel-Concierge)
+- [CryptoCred](https://github.com/devanshjain009/CryptoCred) · Issue and verify academic certificates using blockchain.
+- [FixBuddy](https://github.com/devanshjain009/FixBuddy_DevJam) · Find local professionals and track service bookings.
+- [Study Group Finder](https://github.com/devanshjain009/study-group-finder) · Meet students with shared academic interests.
 
-Specialized agents bring together flight options, maps, weather and local news. The planner saves its progress so travelers can review a choice and resume planning where they left off.
+</details>
 
-`Python` · `LangGraph` · `LangChain` · `MCP`
+## My toolkit
 
-**More projects** &nbsp; [CryptoCred](https://github.com/devanshjain009/CryptoCred) for verifying academic certificates · [FixBuddy](https://github.com/devanshjain009/FixBuddy_DevJam) for booking local services · [Study Group Finder](https://github.com/devanshjain009/study-group-finder) for meeting study partners
+| Area | Technologies |
+| --- | --- |
+| Languages | C++, C, Python, JavaScript, SQL |
+| Gen AI | LangChain, LangGraph, MCP, retrieval-augmented generation |
+| Full stack | MongoDB, Express.js, React, Node.js, Next.js, Tailwind CSS |
+| APIs & data | Flask, REST, Socket.IO, MySQL, Firebase |
+| Deployment & tools | Vercel, Render, MongoDB Atlas, Docker, Git, GitHub, Postman |
 
-## Tools I use
+## Beyond projects
 
-<img src="./assets/tools.png" width="100%" alt="C++, Python, JavaScript, React, Node.js, MongoDB, MySQL and Git">
+I compete in programming contests and have solved **700+ problems in C++** and **47 in MySQL**. Away from the keyboard, I play kho-kho and kabaddi.
 
-<!-- Technology marks sourced from Devicon v2.16.0 (https://github.com/devicons/devicon). -->
+<details>
+<summary><b>Contests, hackathons &amp; sports</b></summary>
 
-## Competitive programming & hackathons
+- **Competitive programming** · LeetCode Knight and Codeforces Pupil with a peak Codeforces rating of 1219.
+- **Cognizance, IIT Roorkee (2026)** · Second place with FitFusion.
+- **Mechathon, Avishkar, MNNIT (2025)** · First runner-up.
+- **Hack36, MNNIT (2025)** · Top 25 of 300+ teams with Cerberus, an AI system for defending web applications.
+- **College championships** · Won kho-kho in 2026 and kabaddi in 2025.
 
-- **[LeetCode](https://leetcode.com/u/dev_ansh_jain_009/)** · Knight with 700+ problems solved in C++
-- **[Codeforces](https://codeforces.com/profile/devanshjain09)** · Pupil with a peak rating of 1219
-- **Cognizance, IIT Roorkee** · Second place with FitFusion in 2026
-- **Hack36, MNNIT** · Top 25 of 300+ teams with Cerberus, an AI tool for detecting web attacks
+</details>
 
-I'm open to collaborating on developer tools, web apps and AI agents. [Get in touch on LinkedIn](https://www.linkedin.com/in/devansh-jain-500ab823b/).
+---
+
+I'm open to collaborating on AI agents, developer tools and full-stack apps. [Connect on LinkedIn ↗](https://www.linkedin.com/in/devansh-jain-500ab823b/)
